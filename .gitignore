@@ -1,0 +1,14 @@
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Generated outputs
+output/*.png
+output/*.pdf
